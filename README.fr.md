@@ -4,6 +4,14 @@
 
 Application web locale en Java réalisée comme projet universitaire dans le cadre du cursus Systèmes d'Information (CESMAC). Elle met en œuvre un système de gestion RH et de paie en Java pur (`com.sun.net.httpserver.HttpServer` + `TreeMap` en mémoire) avec une interface « Planta Técnica » en HTML, CSS et JavaScript natifs, sans aucune bibliothèque externe.
 
+## Aperçu
+
+![Tableau de bord RH d'Esquadro Engenharia affichant les employés actifs et la fiche de paie](docs/images/dashboard.png)
+*Tableau de bord RH principal avec liste des employés actifs, détail de paie (INSS, IRPF, FGTS) et recalcul instantané.*
+
+![Écran de connexion style plan technique avec compteur de verrouillage à 3 essais](docs/images/login.png)
+*Écran de connexion de style plan technique servi par le serveur HTTP Java local avec verrouillage après 3 essais.*
+
 ## Pourquoi j'ai construit ce projet
 
 J'ai développé ce projet durant mon cursus en Systèmes d'Information au CESMAC afin de modéliser de bout en bout un vrai flux RH et paie — inscription sans doublon d'identifiant, calcul des cotisations brésiliennes INSS, IRPF et FGTS (8 %), simulateur de congés payés avec prime constitutionnelle de 1/3 et clôture mensuelle consolidée de l'entreprise — sans m'appuyer sur des frameworks qui masquent le routage HTTP, le stockage d'état ou la logique de calcul.

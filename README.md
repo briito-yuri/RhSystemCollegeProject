@@ -4,6 +4,14 @@
 
 A local Java web application built as an academic project for the Information Systems program (CESMAC). It implements an HR and payroll management system in pure Java (`com.sun.net.httpserver.HttpServer` + in-memory `TreeMap`) with a vanilla HTML, CSS, and JavaScript "Planta Técnica" front-end and zero external libraries.
 
+## Preview
+
+![Esquadro Engenharia HR system dashboard showing active employees and payslip calculation](docs/images/dashboard.png)
+*Main HR dashboard with active employee table, payroll detail view (INSS, IRPF, FGTS), and live recalculation.*
+
+![Engineering blueprint login screen with 3-attempt lockout counter](docs/images/login.png)
+*Blueprint-styled login screen backed by the local Java HTTP server and 3-attempt lockout logic.*
+
 ## Why I built this
 
 I built this project for my Information Systems degree at CESMAC to model a complete HR and payroll flow from end to end — employee registration with strict duplicate-ID prevention, Brazilian INSS, IRPF, and FGTS (8%) calculations, vacation pay with the constitutional 1/3 bonus, and a company-wide monthly closing report — without relying on frameworks that hide the HTTP routing, state storage, or tax rules.

@@ -4,6 +4,14 @@
 
 Aplicação web local em Java desenvolvida como projeto acadêmico do curso de Sistemas de Informação (CESMAC). Implementa um sistema de gestão de RH e folha de pagamento em Java puro (`com.sun.net.httpserver.HttpServer` + `TreeMap` em memória) com interface "Planta Técnica" em HTML, CSS e JavaScript puros, sem nenhuma biblioteca externa.
 
+## Prévia
+
+![Painel principal do sistema de RH da Esquadro Engenharia com funcionários ativos e contracheque](docs/images/dashboard.png)
+*Painel principal de RH com tabela de funcionários ativos, detalhamento do contracheque (INSS, IRPF, FGTS) e cálculo em tempo real.*
+
+![Tela de login estilo planta de engenharia com contador de bloqueio em 3 tentativas](docs/images/login.png)
+*Tela de login no estilo planta técnica atendida pelo servidor HTTP Java local com bloqueio após 3 tentativas.*
+
 ## Por que eu fiz este projeto
 
 Eu desenvolvi este projeto na graduação em Sistemas de Informação no CESMAC para modelar de ponta a ponta o fluxo real de RH e folha de pagamento — cadastro sem ID duplicado, cálculo de INSS, IRPF e FGTS (8%), simulador de férias com adicional constitucional de 1/3 e fechamento mensal consolidado da empresa — sem depender de frameworks prontos que escondem o roteamento HTTP, o controle de estado ou a lógica dos cálculos.

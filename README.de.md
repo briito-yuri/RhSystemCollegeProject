@@ -4,6 +4,14 @@
 
 Eine lokale Java-Webanwendung, entstanden als Hochschulprojekt im Studiengang Informationssysteme (CESMAC). Sie implementiert eine Personal- und Gehaltsabrechnung in reinem Java (`com.sun.net.httpserver.HttpServer` + `TreeMap` im Arbeitsspeicher) mit einem „Planta Técnica“-Frontend in reinem HTML, CSS und JavaScript ohne externe Bibliotheken.
 
+## Vorschau
+
+![HR-Dashboard von Esquadro Engenharia mit aktiven Mitarbeitenden und Gehaltsabrechnung](docs/images/dashboard.png)
+*HR-Hauptansicht mit Mitarbeiterliste, Gehaltsabrechnung (INSS, IRPF, FGTS) und sofortiger Neuberechnung.*
+
+![Anmeldebildschirm im Blaupausen-Design mit Sperrzähler nach 3 Fehlversuchen](docs/images/login.png)
+*Anmeldebildschirm im technischen Blaupausen-Stil über den lokalen Java-HTTP-Server mit Sperre nach 3 Versuchen.*
+
 ## Warum ich dieses Projekt gebaut habe
 
 Ich habe dieses Projekt im Rahmen meines Studiums der Informationssysteme am CESMAC entwickelt, um einen vollständigen HR- und Abrechnungsprozess durchgängig abzubilden — Mitarbeiteranlage ohne doppelte IDs, Berechnung von brasilianischer INSS, IRPF und FGTS (8 %), Urlaubsgeld inklusive 1/3-Zuschlag sowie den monatlichen Gesamtabschluss des Unternehmens — ohne fertige Frameworks zu nutzen, die HTTP-Routing, Datenhaltung oder Berechnungslogik verbergen.
