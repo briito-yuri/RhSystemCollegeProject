@@ -1,0 +1,8 @@
+{
+  "resumo": "Sistema de RH e folha de pagamento em Java puro (HttpServer + TreeMap) com interface em HTML, CSS e JS.",
+  "resumo_en": "HR & payroll system built in pure Java (HttpServer + TreeMap) with a vanilla HTML, CSS, and JS interface.",
+  "resumo_de": "HR- & Gehaltsabrechnungssystem in reinem Java (HttpServer + TreeMap) mit HTML-, CSS- und JS-Oberfläche.",
+  "resumo_fr": "Système RH et paie en Java pur (HttpServer + TreeMap) avec interface en HTML, CSS et JavaScript.",
+  "stack": ["Java", "HttpServer", "HTML/CSS", "JavaScript"],
+  "badge": "JAVA"
+}
